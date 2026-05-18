@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!doctype html>
 <html lang="en">
   <head>
@@ -11,3 +12,48 @@
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
+=======
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HelpDesk Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div>HelpDesk Pro</div>
+  <button>Logout</button>
+</header>
+
+<section class="container">
+
+  <div class="tickets">
+    <h2>All Tickets</h2>
+    <div id="ticketBox"></div>
+  </div>
+
+  <div class="form">
+    <h2>New Ticket</h2>
+
+    <input id="subject" placeholder="Subject">
+    <textarea id="desc" placeholder="Description"></textarea>
+
+    <select id="level">
+      <option value="">Priority</option>
+      <option>Low</option>
+      <option>Medium</option>
+      <option>High</option>
+    </select>
+
+    <p id="msg"></p>
+
+    <button onclick="createTicket()">Add Ticket</button>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+>>>>>>> c11ab8dc20eefef0704933906c9c5115094be679
